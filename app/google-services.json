@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "185830893285",
+    "firebase_url": "https://stylemate-d79a4-default-rtdb.firebaseio.com",
+    "project_id": "stylemate-d79a4",
+    "storage_bucket": "stylemate-d79a4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:185830893285:android:cbe79fc7eaa52e0d6f960c",
+        "android_client_info": {
+          "package_name": "com.kimberley.stylemate"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC4Qe3_f6uOVx8piXB6wNXWMP418fpGjaY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
